@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern PvP SMP</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #090e18;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #111b2b;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: #43e68b;
+  font-size: 23px;
+  font-weight: 900;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover { color: #43e68b; }
+
+.hero {
+  min-height: 520px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+  background: linear-gradient(135deg,#10251f,#101827,#142b3d);
+}
+
+.hero h1 {
+  font-size: clamp(40px,8vw,75px);
+}
+
+.hero h1 span { color: #43e68b; }
+
+.hero p {
+  color: #bdc9d8;
+  margin: 20px 0 30px;
+}
+
+.button {
+  display: inline-block;
+  padding: 15px 28px;
+  border: none;
+  border-radius: 8px;
+  background: #43e68b;
+  color: #07140d;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.button:hover {
+  background: #75ffac;
+  transform: translateY(-3px);
+}
+
+.container {
+  max-width: 1050px;
+  margin: auto;
+  padding: 70px 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.server-box, .card, .rules {
+  background: #131f30;
+  border: 1px solid #2a4055;
+  border-radius: 14px;
+  padding: 30px;
+  text-align: center;
+}
+
+.server-ip {
+  color: #43e68b;
+  margin: 20px 0;
+  word-break: break-all;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+
+.card h3 {
+  color: #43e68b;
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: #bdc9d8;
+  line-height: 1.6;
+}
+
+.rules {
+  text-align: left;
+  line-height: 2.2;
+  color: #bdc9d8;
+}
+
+footer {
+  padding: 35px;
+  text-align: center;
+  background: #111b2b;
+  color: #aab8c9;
+}
+
+#message {
+  margin-top: 15px;
+  color: #43e68b;
+}
+
+@media(max-width:600px) {
+  header {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">MODERN PvP SMP</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#server">Server</a>
+    <a href="#features">Features</a>
+    <a href="#rules">Rules</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>MODERN <span>PvP SMP</span></h1>
+  <p>Build. Fight. Survive. Become a Legend.</p>
+
+  <a href="https://bloxd.io/" target="_blank"
+     rel="noopener noreferrer" class="button">
+    PLAY NOW
+  </a>
+</section>
+
+<section class="container" id="server">
+  <h2>🎮 JOIN OUR SERVER</h2>
+
+  <div class="server-box">
+    <h3>MODERN PvP SMP</h3>
+
+    <div class="server-ip" id="serverIP">
+      YOUR_SERVER_LINK
+    </div>
+
+    <button class="button" onclick="copyIP()">
+      COPY SERVER LINK
+    </button>
+
+    <p id="message"></p>
+  </div>
+</section>
+
+<section class="container" id="features">
+  <h2>🔥 SERVER FEATURES</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>⚔️ PvP Battles</h3>
+      <p>Fight other players and become the strongest!</p>
+    </div>
+
+    <div class="card">
+      <h3>🏠 Survival</h3>
+      <p>Build your base and survive with friends!</p>
+    </div>
+
+    <div class="card">
+      <h3>👑 Community</h3>
+      <p>Meet players and create your own team!</p>
+    </div>
+  </div>
+</section>
+
+<section class="container" id="rules">
+  <h2>📜 SERVER RULES</h2>
+
+  <div class="rules">
+    1. Respect all players.<br>
+    2. No cheating or exploiting.<br>
+    3. No spam.<br>
+    4. Do not ruin other players' experience.<br>
+    5. Follow staff instructions.<br>
+    6. Have fun!
+  </div>
+</section>
+
+<section class="container" id="community">
+  <h2>💬 JOIN OUR COMMUNITY</h2>
+
+  <div class="server-box">
+    <p style="margin-bottom:20px">
+      Join our Discord and meet other players!
+    </p>
+
+    <a class="button"
+       href="https://discord.com/"
+       target="_blank"
+       rel="noopener noreferrer">
+       JOIN DISCORD
+    </a>
+  </div>
+</section>
+
+<footer>
+  <h3>MODERN PvP SMP</h3>
+  <p style="margin-top:10px">
+    © 2026 Modern PvP SMP
+  </p>
+  <p style="margin-top:8px">
+    Made for Bloxd.io players ❤️
+  </p>
+  <a href="#home" style="color:#43e68b">
+    BACK TO TOP ↑
+  </a>
+</footer>
+
+<script>
+async function copyIP() {
+  const ip = document.getElementById("serverIP").innerText.trim();
+  const message = document.getElementById("message");
+
+  try {
+    await navigator.clipboard.writeText(ip);
+    message.innerText = "✅ Server link copied!";
+  } catch (error) {
+    const field = document.createElement("textarea");
+    field.value = ip;
+    document.body.appendChild(field);
+    field.select();
+
+    const success = document.execCommand("copy");
+    field.remove();
+
+    message.innerText = success
+      ? "✅ Server link copied!"
+      : "❌ Copy failed. Please copy manually.";
+  }
+}
+</script>
+
+</body>
+</html>
